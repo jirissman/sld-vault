@@ -43,7 +43,7 @@ A **Drop** is complete when at least one **Copy** of every one of its **Cards**,
 _Avoid_: Finished, full set
 
 **Cost to Complete**:
-The market price of the **Cards** still missing from **Collection Scope**, priced at the non-foil printing wherever one exists.
+The market price of the missing **Cards** in a scope, priced at the non-foil printing wherever one exists. For the collection, every **Card** missing from **Collection Scope**, **Random Bonus Cards** included. For a **Drop**, only the missing **Cards** that stop it being **Complete**, so **Random Bonus Cards** are left out.
 _Avoid_: Remaining cost
 
 ## Money

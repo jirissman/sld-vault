@@ -46,6 +46,10 @@ _Avoid_: Finished, full set
 The market price of the missing **Cards** in a scope, priced at the non-foil printing wherever one exists. For the collection, every **Card** missing from **Collection Scope**, **Random Bonus Cards** included. For a **Drop**, only the missing **Cards** that stop it being **Complete**, so **Random Bonus Cards** are left out.
 _Avoid_: Remaining cost
 
+**Showcase**:
+The public, read-only view of the collection: which **Cards** are owned and in which finishes, and how close each **Drop** is to **Complete**. It never shows how many **Copies** are owned, or any money.
+_Avoid_: Public profile, demo
+
 ## Money
 
 **Purchase**:

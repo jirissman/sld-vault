@@ -47,7 +47,7 @@ One unopened **Edition** the collector holds. Its contents are not owned: they d
 _Avoid_: Sealed, sealed product, pack
 
 **Collection Scope**:
-The **Cards** the collector aims to own: every **Card** bearing the SLD set code with a 2019–2022 copyright date, tokens and promos that belong to no **Drop** included, plus the **Ultimate Editions**.
+The **Cards** the collector aims to own in the binder: every **Card** bearing the SLD set code with a 2019–2022 copyright date, tokens and promos that belong to no **Drop** included, plus the **Ultimate Editions**. It limits only what can be **Complete**, the **Showcase**, and **Cost to Complete**. **Singles** and **Boxes** of any Secret Lair **Drop**, of any year, are still tracked for **Market Value** and **Cost Basis**.
 _Avoid_: Wishlist, targets
 
 **Complete**:

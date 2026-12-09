@@ -10,5 +10,5 @@ The collection is public so it can be shown off, but the public **Showcase** onl
 ## Consequences
 
 - Routes are default-deny. Public responses use dedicated models holding only Card identity, the owned flag and finishes, and a schema test guards them.
-- Real data lives only in the hosted database. The repo, CI, previews and screenshots of private views use synthetic **Singles** and **Purchases**.
+- Real data lives only in the hosted database. The repo, CI, previews and screenshots of private views use synthetic **Singles** and **Purchases**. Previews never run on Neon branches of production, including through the Neon–Vercel integration, because branches copy real data.
 - Backups are encrypted dumps kept in a private repo, never plaintext artifacts in this public one.

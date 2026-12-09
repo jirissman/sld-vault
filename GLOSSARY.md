@@ -81,5 +81,5 @@ A **Cost Basis** taken from the collector's estimate, or from **Market Value** a
 _Avoid_: Guess, unknown cost
 
 **Market Value**:
-The current market price of a **Single** or **Box**, from a public price source.
-_Avoid_: Value, worth
+The most recently observed market price of a **Single** (its **Card** in that finish, never another finish) or a **Box** (its **Edition**), from a public price source, with the date it was observed. It is based on recent sales where one exists, otherwise on current listings, and is labelled as a listing price when it is. It stays valid when the source goes quiet, but is stale once more than 30 days old. A **Card** or **Edition** that has never been priced has no **Market Value**.
+_Avoid_: Value, worth, price

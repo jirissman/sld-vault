@@ -20,6 +20,10 @@ _Avoid_: Bundle (that is a **Purchase** concept)
 A specific printing that belongs to a **Drop**'s contents, identified independently of who owns it. Its finishes (non-foil, foil, etched) are options of the same **Card**, not separate **Cards**.
 _Avoid_: Item, printing
 
+**Foil Treatment**:
+The look of a **Card**'s foil finish, e.g. traditional, rainbow, galaxy or confetti foil. It is fixed by the **Card** and finish, never chosen per **Single**, and it doesn't affect whether a **Drop** is **Complete**.
+_Avoid_: Foil type, finish (a finish is only non-foil, foil or etched)
+
 **Ultimate Edition**:
 A boxed Secret Lair product with its own contents, included in **Collection Scope** even though its cards don't carry the SLD set code. Each is treated as a **Drop** sold in a single **Edition**.
 _Avoid_: UE box
@@ -47,7 +51,7 @@ One unopened **Edition** the collector holds. Its contents are not owned: they d
 _Avoid_: Sealed, sealed product, pack
 
 **Collection Scope**:
-The **Cards** the collector aims to own in the binder: every **Card** bearing the SLD set code with a 2019–2022 copyright date, tokens and promos that belong to no **Drop** included, plus the **Ultimate Editions**. It limits only what can be **Complete**, the **Showcase**, and **Cost to Complete**. **Singles** and **Boxes** of any Secret Lair **Drop**, of any year, are still tracked for **Market Value** and **Cost Basis**.
+The **Cards** the collector aims to own in the binder: every **Card** of a **Drop** first released in 2019–2022, plus the **Ultimate Editions**, plus SLD tokens and promos from those years that belong to no **Drop**. Scope is decided per **Drop**, so a **Drop**'s **Cards** are in or out together, and a **Card** is in if any of its **Drops** is. It limits only what can be **Complete**, the **Showcase**, and **Cost to Complete**. **Singles** and **Boxes** of any Secret Lair **Drop**, of any year, are still tracked for **Market Value** and **Cost Basis**.
 _Avoid_: Wishlist, targets
 
 **Complete**:

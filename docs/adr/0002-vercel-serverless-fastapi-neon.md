@@ -16,4 +16,4 @@ v1 runs at `vault.josephrissman.com` as a single Vercel Hobby project using Verc
 - Vercel Services is in Beta. If it misbehaves, fall back to the legacy `/api` Python-functions directory in the same project.
 - Every request may hit a fresh function instance. Use Neon's pooled connection string with sync SQLAlchemy + psycopg 3, `NullPool`, and prepared statements off.
 - Scheduled work runs from GitHub Actions, not a server process. Add an idempotent Vercel cron as a backup, because GitHub disables schedules in public repos after 60 quiet days.
-- Preview deployments can't log in (the OAuth callback is fixed to the production domain), which suits their synthetic-only data.
+- The OAuth callback is fixed to the production domain, so previews log in through a guarded owner bypass against synthetic data instead ([ADR 0004](0004-actions-deploy-production-vercel-builds-previews.md)).
